@@ -1,0 +1,36 @@
+{
+  "project": "某采石场爆破草案（故意保留典型问题，用于校核 FAIL 演示）",
+  "settings": {
+    "holeDiameterMm": 140,
+    "explosiveDensityKgM3": 1150,
+    "patternDensityCoeff": 1.25,
+    "minDeckDelayMs": 25
+  },
+  "holes": [
+    { "id": "A1", "x": 0.0,  "y": 0.0, "depthM": 12.0, "spacingM": 5.0, "lithology": "limestone" },
+    { "id": "A2", "x": 5.0,  "y": 0.0, "depthM": 12.0, "spacingM": 5.0, "lithology": "limestone" },
+    { "id": "A3", "x": 10.0, "y": 0.0, "depthM": 12.0, "spacingM": 5.0, "lithology": "limestone" },
+    { "id": "A4", "x": 15.0, "y": 0.0, "depthM": 12.0, "spacingM": 5.0, "lithology": "limestone" },
+    { "id": "A5", "x": 20.0, "y": 0.0, "depthM": 12.0, "spacingM": 5.0, "lithology": "limestone" },
+    { "id": "SH1", "x": 2.5, "y": 6.0, "depthM": 4.0, "spacingM": 5.2, "lithology": "granite" },
+    { "id": "D1", "x": 10.0, "y": 6.0, "depthM": 14.0, "spacingM": 4.5, "lithology": "limestone",
+      "decks": [
+        { "id": "D1-L", "chargeFraction": 0.6, "label": "下层" },
+        { "id": "D1-U", "chargeFraction": 0.4, "label": "上层" }
+      ] }
+  ],
+  "receptors": [
+    { "id": "V1", "name": "山前村", "kind": "village", "x": 90.0, "y": 30.0, "allowableVCmS": 1.5 },
+    { "id": "P1", "name": "旧水塘", "kind": "pond", "x": -30.0, "y": 60.0, "allowableVCmS": 1.0 }
+  ],
+  "assignment": [
+    { "holeId": "A1", "stage": 1 },
+    { "holeId": "A2", "stage": 1 },
+    { "holeId": "A3", "stage": 1 },
+    { "holeId": "A4", "stage": 1 },
+    { "holeId": "A5", "stage": 1 },
+    { "holeId": "SH1", "stage": 1 },
+    { "holeId": "D1", "deckId": "D1-L", "stage": 1 },
+    { "holeId": "D1", "deckId": "D1-U", "stage": 1 }
+  ]
+}

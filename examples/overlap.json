@@ -1,0 +1,30 @@
+{
+  "project": "延时叠合识别示例（相邻段别误差窗口相交）",
+  "settings": {
+    "holeDiameterMm": 120,
+    "explosiveDensityKgM3": 1100,
+    "patternDensityCoeff": 1.2,
+    "minDeckDelayMs": 25
+  },
+  "detonators": [
+    { "stage": 1, "nominalDelayMs": 0,   "toleranceMs": 0 },
+    { "stage": 2, "nominalDelayMs": 25,  "toleranceMs": 20 },
+    { "stage": 3, "nominalDelayMs": 50,  "toleranceMs": 20 },
+    { "stage": 4, "nominalDelayMs": 100, "toleranceMs": 10 }
+  ],
+  "holes": [
+    { "id": "H1", "x": 0.0,  "y": 0.0, "depthM": 8.0, "spacingM": 3.0, "lithology": "sandstone" },
+    { "id": "H2", "x": 3.0,  "y": 0.0, "depthM": 8.0, "spacingM": 3.0, "lithology": "sandstone" },
+    { "id": "H3", "x": 6.0,  "y": 0.0, "depthM": 8.0, "spacingM": 3.0, "lithology": "sandstone" },
+    { "id": "H4", "x": 9.0,  "y": 0.0, "depthM": 8.0, "spacingM": 3.0, "lithology": "sandstone" }
+  ],
+  "receptors": [
+    { "id": "V1", "name": "远处村庄", "kind": "village", "x": 300.0, "y": 0.0, "allowableVCmS": 2.0 }
+  ],
+  "assignment": [
+    { "holeId": "H1", "stage": 1 },
+    { "holeId": "H2", "stage": 2 },
+    { "holeId": "H3", "stage": 3 },
+    { "holeId": "H4", "stage": 4 }
+  ]
+}

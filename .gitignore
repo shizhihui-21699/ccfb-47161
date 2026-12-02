@@ -16,3 +16,18 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# --- Scala / sbt / JVM ---
+target/
+project/target/
+project/project/target/
+*.class
+*.jar
+*.log
+.bloop/
+.bsp/
+.metals/
+.idea/
+.vscode/
+*.swp
+.DS_Store

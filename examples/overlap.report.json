@@ -1,0 +1,356 @@
+{
+  "project": "延时叠合识别示例（相邻段别误差窗口相交）",
+  "generatedAt": "2026-12-03 00:31:46",
+  "status": "PASS",
+  "assignmentGenerated": false,
+  "summary": {
+    "holeCount": 4,
+    "deckEventCount": 4,
+    "receptorCount": 1,
+    "usedStageCount": 4,
+    "groupCount": 3,
+    "mergedGroupCount": 1,
+    "totalChargeKg": 91.2,
+    "maxStageChargeKg": 22.8,
+    "blockerCount": 0,
+    "warningCount": 0,
+    "infoCount": 1
+  },
+  "vibrationLimits": [
+    {
+      "receptorId": "V1",
+      "receptorName": "远处村庄",
+      "kind": "village",
+      "allowableVCmS": 2,
+      "nearestDistanceM": 291,
+      "bindingLithology": "砂岩",
+      "k": 200,
+      "alpha": 1.7,
+      "maxStageChargeKg": 7282.3
+    }
+  ],
+  "holes": [
+    {
+      "holeId": "H1",
+      "lithology": "sandstone",
+      "lithologyDisplayName": "砂岩",
+      "diameterMm": 120,
+      "spacingM": 3,
+      "burdenM": 2.5,
+      "depthM": 8,
+      "x": 0,
+      "y": 0,
+      "rockVolumeM3": 60,
+      "powderFactorKgPerM3": 0.38,
+      "designChargeKg": 22.8,
+      "totalChargeColumnM": 1.833,
+      "topStemmingM": 6.17,
+      "requiredStemmingM": 3,
+      "stemmingMarginM": 3.17,
+      "stemmingOk": true,
+      "maxChargeForStemmingKg": 62.2,
+      "decks": [
+        {
+          "deckId": "H1-D1",
+          "label": "主装药",
+          "fraction": 1,
+          "chargeKg": 22.8,
+          "chargeColumnM": 1.833,
+          "depthMidM": 7.08,
+          "intervalStemmingM": 2
+        }
+      ],
+      "issues": []
+    },
+    {
+      "holeId": "H2",
+      "lithology": "sandstone",
+      "lithologyDisplayName": "砂岩",
+      "diameterMm": 120,
+      "spacingM": 3,
+      "burdenM": 2.5,
+      "depthM": 8,
+      "x": 3,
+      "y": 0,
+      "rockVolumeM3": 60,
+      "powderFactorKgPerM3": 0.38,
+      "designChargeKg": 22.8,
+      "totalChargeColumnM": 1.833,
+      "topStemmingM": 6.17,
+      "requiredStemmingM": 3,
+      "stemmingMarginM": 3.17,
+      "stemmingOk": true,
+      "maxChargeForStemmingKg": 62.2,
+      "decks": [
+        {
+          "deckId": "H2-D1",
+          "label": "主装药",
+          "fraction": 1,
+          "chargeKg": 22.8,
+          "chargeColumnM": 1.833,
+          "depthMidM": 7.08,
+          "intervalStemmingM": 2
+        }
+      ],
+      "issues": []
+    },
+    {
+      "holeId": "H3",
+      "lithology": "sandstone",
+      "lithologyDisplayName": "砂岩",
+      "diameterMm": 120,
+      "spacingM": 3,
+      "burdenM": 2.5,
+      "depthM": 8,
+      "x": 6,
+      "y": 0,
+      "rockVolumeM3": 60,
+      "powderFactorKgPerM3": 0.38,
+      "designChargeKg": 22.8,
+      "totalChargeColumnM": 1.833,
+      "topStemmingM": 6.17,
+      "requiredStemmingM": 3,
+      "stemmingMarginM": 3.17,
+      "stemmingOk": true,
+      "maxChargeForStemmingKg": 62.2,
+      "decks": [
+        {
+          "deckId": "H3-D1",
+          "label": "主装药",
+          "fraction": 1,
+          "chargeKg": 22.8,
+          "chargeColumnM": 1.833,
+          "depthMidM": 7.08,
+          "intervalStemmingM": 2
+        }
+      ],
+      "issues": []
+    },
+    {
+      "holeId": "H4",
+      "lithology": "sandstone",
+      "lithologyDisplayName": "砂岩",
+      "diameterMm": 120,
+      "spacingM": 3,
+      "burdenM": 2.5,
+      "depthM": 8,
+      "x": 9,
+      "y": 0,
+      "rockVolumeM3": 60,
+      "powderFactorKgPerM3": 0.38,
+      "designChargeKg": 22.8,
+      "totalChargeColumnM": 1.833,
+      "topStemmingM": 6.17,
+      "requiredStemmingM": 3,
+      "stemmingMarginM": 3.17,
+      "stemmingOk": true,
+      "maxChargeForStemmingKg": 62.2,
+      "decks": [
+        {
+          "deckId": "H4-D1",
+          "label": "主装药",
+          "fraction": 1,
+          "chargeKg": 22.8,
+          "chargeColumnM": 1.833,
+          "depthMidM": 7.08,
+          "intervalStemmingM": 2
+        }
+      ],
+      "issues": []
+    }
+  ],
+  "network": {
+    "stages": [
+      {
+        "stage": 1,
+        "nominalDelayMs": 0,
+        "toleranceMs": 0,
+        "windowLowMs": 0,
+        "windowHighMs": 0,
+        "used": true,
+        "stageChargeKg": 22.8,
+        "events": [
+          {
+            "holeId": "H1",
+            "deckId": "H1-D1",
+            "label": "主装药",
+            "chargeKg": 22.8
+          }
+        ]
+      },
+      {
+        "stage": 2,
+        "nominalDelayMs": 25,
+        "toleranceMs": 20,
+        "windowLowMs": 5,
+        "windowHighMs": 45,
+        "used": true,
+        "stageChargeKg": 22.8,
+        "events": [
+          {
+            "holeId": "H2",
+            "deckId": "H2-D1",
+            "label": "主装药",
+            "chargeKg": 22.8
+          }
+        ]
+      },
+      {
+        "stage": 3,
+        "nominalDelayMs": 50,
+        "toleranceMs": 20,
+        "windowLowMs": 30,
+        "windowHighMs": 70,
+        "used": true,
+        "stageChargeKg": 22.8,
+        "events": [
+          {
+            "holeId": "H3",
+            "deckId": "H3-D1",
+            "label": "主装药",
+            "chargeKg": 22.8
+          }
+        ]
+      },
+      {
+        "stage": 4,
+        "nominalDelayMs": 100,
+        "toleranceMs": 10,
+        "windowLowMs": 90,
+        "windowHighMs": 110,
+        "used": true,
+        "stageChargeKg": 22.8,
+        "events": [
+          {
+            "holeId": "H4",
+            "deckId": "H4-D1",
+            "label": "主装药",
+            "chargeKg": 22.8
+          }
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "groupId": "G1",
+        "stages": [
+          1
+        ],
+        "merged": false,
+        "nominalDelayMs": 0,
+        "windowMs": [
+          0,
+          0
+        ],
+        "totalChargeKg": 22.8,
+        "eventKeys": [
+          "H1#H1-D1"
+        ]
+      },
+      {
+        "groupId": "G2",
+        "stages": [
+          2,
+          3
+        ],
+        "merged": true,
+        "nominalDelayMs": 25,
+        "windowMs": [
+          5,
+          70
+        ],
+        "totalChargeKg": 45.6,
+        "eventKeys": [
+          "H2#H2-D1",
+          "H3#H3-D1"
+        ]
+      },
+      {
+        "groupId": "G3",
+        "stages": [
+          4
+        ],
+        "merged": false,
+        "nominalDelayMs": 100,
+        "windowMs": [
+          90,
+          110
+        ],
+        "totalChargeKg": 22.8,
+        "eventKeys": [
+          "H4#H4-D1"
+        ]
+      }
+    ],
+    "deckDelays": []
+  },
+  "vibrationChecks": [
+    {
+      "groupId": "G1",
+      "stages": [
+        1
+      ],
+      "receptorId": "V1",
+      "receptorName": "远处村庄",
+      "kind": "village",
+      "totalChargeKg": 22.8,
+      "distanceM": 300,
+      "k": 200,
+      "alpha": 1.7,
+      "allowableChargeKg": 7979.1,
+      "predictedVCmS": 0.072,
+      "limitVCmS": 2,
+      "utilization": 0.003,
+      "ok": true
+    },
+    {
+      "groupId": "G2",
+      "stages": [
+        2,
+        3
+      ],
+      "receptorId": "V1",
+      "receptorName": "远处村庄",
+      "kind": "village",
+      "totalChargeKg": 45.6,
+      "distanceM": 294,
+      "k": 200,
+      "alpha": 1.7,
+      "allowableChargeKg": 7509.8,
+      "predictedVCmS": 0.111,
+      "limitVCmS": 2,
+      "utilization": 0.006,
+      "ok": true
+    },
+    {
+      "groupId": "G3",
+      "stages": [
+        4
+      ],
+      "receptorId": "V1",
+      "receptorName": "远处村庄",
+      "kind": "village",
+      "totalChargeKg": 22.8,
+      "distanceM": 291,
+      "k": 200,
+      "alpha": 1.7,
+      "allowableChargeKg": 7282.3,
+      "predictedVCmS": 0.076,
+      "limitVCmS": 2,
+      "utilization": 0.003,
+      "ok": true
+    }
+  ],
+  "issues": [
+    {
+      "code": "DELAY_WINDOW_MERGED",
+      "severity": "info",
+      "target": "G2",
+      "message": "G2 由段别 2/3 因延期误差窗口叠合而成（名义 25.0 ms，发火窗口 5.0~70.0 ms），已按合并总药量 45.6 kg 校核",
+      "details": {}
+    }
+  ],
+  "recommendations": [
+    "时序提示：G2 内段别 2、3 的延期误差窗口叠合，建议加大相邻段名义时差或选用误差更窄的雷管，使实际发火不叠段。"
+  ]
+}

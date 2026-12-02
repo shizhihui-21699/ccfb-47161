@@ -1,0 +1,677 @@
+{
+  "project": "某采石场爆破草案（故意保留典型问题，用于校核 FAIL 演示）",
+  "generatedAt": "2026-12-03 00:31:46",
+  "status": "FAIL",
+  "assignmentGenerated": false,
+  "summary": {
+    "holeCount": 7,
+    "deckEventCount": 8,
+    "receptorCount": 2,
+    "usedStageCount": 1,
+    "groupCount": 1,
+    "mergedGroupCount": 0,
+    "totalChargeKg": 642.5,
+    "maxStageChargeKg": 642.5,
+    "blockerCount": 4,
+    "warningCount": 0,
+    "infoCount": 0
+  },
+  "vibrationLimits": [
+    {
+      "receptorId": "V1",
+      "receptorName": "山前村",
+      "kind": "village",
+      "allowableVCmS": 1.5,
+      "nearestDistanceM": 76.16,
+      "bindingLithology": "石灰岩（中硬）",
+      "k": 180,
+      "alpha": 1.65,
+      "maxStageChargeKg": 73.3
+    },
+    {
+      "receptorId": "P1",
+      "receptorName": "旧水塘",
+      "kind": "pond",
+      "allowableVCmS": 1,
+      "nearestDistanceM": 63.03,
+      "bindingLithology": "花岗岩（坚硬）",
+      "k": 120,
+      "alpha": 1.55,
+      "maxStageChargeKg": 23.7
+    }
+  ],
+  "holes": [
+    {
+      "holeId": "A1",
+      "lithology": "limestone",
+      "lithologyDisplayName": "石灰岩（中硬）",
+      "diameterMm": 140,
+      "spacingM": 5,
+      "burdenM": 4,
+      "depthM": 12,
+      "x": 0,
+      "y": 0,
+      "rockVolumeM3": 240,
+      "powderFactorKgPerM3": 0.42,
+      "designChargeKg": 100.8,
+      "totalChargeColumnM": 5.694,
+      "topStemmingM": 6.31,
+      "requiredStemmingM": 3.5,
+      "stemmingMarginM": 2.81,
+      "stemmingOk": true,
+      "maxChargeForStemmingKg": 150.5,
+      "decks": [
+        {
+          "deckId": "A1-D1",
+          "label": "主装药",
+          "fraction": 1,
+          "chargeKg": 100.8,
+          "chargeColumnM": 5.694,
+          "depthMidM": 9.15,
+          "intervalStemmingM": 2
+        }
+      ],
+      "issues": []
+    },
+    {
+      "holeId": "A2",
+      "lithology": "limestone",
+      "lithologyDisplayName": "石灰岩（中硬）",
+      "diameterMm": 140,
+      "spacingM": 5,
+      "burdenM": 4,
+      "depthM": 12,
+      "x": 5,
+      "y": 0,
+      "rockVolumeM3": 240,
+      "powderFactorKgPerM3": 0.42,
+      "designChargeKg": 100.8,
+      "totalChargeColumnM": 5.694,
+      "topStemmingM": 6.31,
+      "requiredStemmingM": 3.5,
+      "stemmingMarginM": 2.81,
+      "stemmingOk": true,
+      "maxChargeForStemmingKg": 150.5,
+      "decks": [
+        {
+          "deckId": "A2-D1",
+          "label": "主装药",
+          "fraction": 1,
+          "chargeKg": 100.8,
+          "chargeColumnM": 5.694,
+          "depthMidM": 9.15,
+          "intervalStemmingM": 2
+        }
+      ],
+      "issues": []
+    },
+    {
+      "holeId": "A3",
+      "lithology": "limestone",
+      "lithologyDisplayName": "石灰岩（中硬）",
+      "diameterMm": 140,
+      "spacingM": 5,
+      "burdenM": 4,
+      "depthM": 12,
+      "x": 10,
+      "y": 0,
+      "rockVolumeM3": 240,
+      "powderFactorKgPerM3": 0.42,
+      "designChargeKg": 100.8,
+      "totalChargeColumnM": 5.694,
+      "topStemmingM": 6.31,
+      "requiredStemmingM": 3.5,
+      "stemmingMarginM": 2.81,
+      "stemmingOk": true,
+      "maxChargeForStemmingKg": 150.5,
+      "decks": [
+        {
+          "deckId": "A3-D1",
+          "label": "主装药",
+          "fraction": 1,
+          "chargeKg": 100.8,
+          "chargeColumnM": 5.694,
+          "depthMidM": 9.15,
+          "intervalStemmingM": 2
+        }
+      ],
+      "issues": []
+    },
+    {
+      "holeId": "A4",
+      "lithology": "limestone",
+      "lithologyDisplayName": "石灰岩（中硬）",
+      "diameterMm": 140,
+      "spacingM": 5,
+      "burdenM": 4,
+      "depthM": 12,
+      "x": 15,
+      "y": 0,
+      "rockVolumeM3": 240,
+      "powderFactorKgPerM3": 0.42,
+      "designChargeKg": 100.8,
+      "totalChargeColumnM": 5.694,
+      "topStemmingM": 6.31,
+      "requiredStemmingM": 3.5,
+      "stemmingMarginM": 2.81,
+      "stemmingOk": true,
+      "maxChargeForStemmingKg": 150.5,
+      "decks": [
+        {
+          "deckId": "A4-D1",
+          "label": "主装药",
+          "fraction": 1,
+          "chargeKg": 100.8,
+          "chargeColumnM": 5.694,
+          "depthMidM": 9.15,
+          "intervalStemmingM": 2
+        }
+      ],
+      "issues": []
+    },
+    {
+      "holeId": "A5",
+      "lithology": "limestone",
+      "lithologyDisplayName": "石灰岩（中硬）",
+      "diameterMm": 140,
+      "spacingM": 5,
+      "burdenM": 4,
+      "depthM": 12,
+      "x": 20,
+      "y": 0,
+      "rockVolumeM3": 240,
+      "powderFactorKgPerM3": 0.42,
+      "designChargeKg": 100.8,
+      "totalChargeColumnM": 5.694,
+      "topStemmingM": 6.31,
+      "requiredStemmingM": 3.5,
+      "stemmingMarginM": 2.81,
+      "stemmingOk": true,
+      "maxChargeForStemmingKg": 150.5,
+      "decks": [
+        {
+          "deckId": "A5-D1",
+          "label": "主装药",
+          "fraction": 1,
+          "chargeKg": 100.8,
+          "chargeColumnM": 5.694,
+          "depthMidM": 9.15,
+          "intervalStemmingM": 2
+        }
+      ],
+      "issues": []
+    },
+    {
+      "holeId": "SH1",
+      "lithology": "granite",
+      "lithologyDisplayName": "花岗岩（坚硬）",
+      "diameterMm": 140,
+      "spacingM": 5.2,
+      "burdenM": 4.16,
+      "depthM": 4,
+      "x": 2.5,
+      "y": 6,
+      "rockVolumeM3": 86.53,
+      "powderFactorKgPerM3": 0.5,
+      "designChargeKg": 43.26,
+      "totalChargeColumnM": 2.444,
+      "topStemmingM": 1.56,
+      "requiredStemmingM": 3.74,
+      "stemmingMarginM": -2.19,
+      "stemmingOk": false,
+      "maxChargeForStemmingKg": 4.5,
+      "decks": [
+        {
+          "deckId": "SH1-D1",
+          "label": "主装药",
+          "fraction": 1,
+          "chargeKg": 43.26,
+          "chargeColumnM": 2.444,
+          "depthMidM": 2.78,
+          "intervalStemmingM": 2
+        }
+      ],
+      "issues": [
+        {
+          "code": "STEMMING_INSUFFICIENT",
+          "severity": "blocker",
+          "target": "SH1",
+          "message": "顶部堵塞长度 1.56 m 小于经验最小值 3.74 m（抵抗线 4.16 m × 0.9 与 25.0×孔径 140.0 mm 取大），存在冲孔、飞石风险",
+          "details": {
+            "actualStemmingM": 1.56,
+            "requiredStemmingM": 3.74,
+            "marginM": -2.19,
+            "designChargeKg": 43.3
+          }
+        }
+      ]
+    },
+    {
+      "holeId": "D1",
+      "lithology": "limestone",
+      "lithologyDisplayName": "石灰岩（中硬）",
+      "diameterMm": 140,
+      "spacingM": 4.5,
+      "burdenM": 3.6,
+      "depthM": 14,
+      "x": 10,
+      "y": 6,
+      "rockVolumeM3": 226.8,
+      "powderFactorKgPerM3": 0.42,
+      "designChargeKg": 95.26,
+      "totalChargeColumnM": 5.381,
+      "topStemmingM": 6.62,
+      "requiredStemmingM": 3.5,
+      "stemmingMarginM": 3.12,
+      "stemmingOk": true,
+      "maxChargeForStemmingKg": 150.5,
+      "decks": [
+        {
+          "deckId": "D1-L",
+          "label": "下层",
+          "fraction": 0.6,
+          "chargeKg": 57.15,
+          "chargeColumnM": 3.228,
+          "depthMidM": 12.39,
+          "intervalStemmingM": 2
+        },
+        {
+          "deckId": "D1-U",
+          "label": "上层",
+          "fraction": 0.4,
+          "chargeKg": 38.1,
+          "chargeColumnM": 2.152,
+          "depthMidM": 7.7,
+          "intervalStemmingM": 2
+        }
+      ],
+      "issues": []
+    }
+  ],
+  "network": {
+    "stages": [
+      {
+        "stage": 1,
+        "nominalDelayMs": 0,
+        "toleranceMs": 0,
+        "windowLowMs": 0,
+        "windowHighMs": 0,
+        "used": true,
+        "stageChargeKg": 642.52,
+        "events": [
+          {
+            "holeId": "A1",
+            "deckId": "A1-D1",
+            "label": "主装药",
+            "chargeKg": 100.8
+          },
+          {
+            "holeId": "A2",
+            "deckId": "A2-D1",
+            "label": "主装药",
+            "chargeKg": 100.8
+          },
+          {
+            "holeId": "A3",
+            "deckId": "A3-D1",
+            "label": "主装药",
+            "chargeKg": 100.8
+          },
+          {
+            "holeId": "A4",
+            "deckId": "A4-D1",
+            "label": "主装药",
+            "chargeKg": 100.8
+          },
+          {
+            "holeId": "A5",
+            "deckId": "A5-D1",
+            "label": "主装药",
+            "chargeKg": 100.8
+          },
+          {
+            "holeId": "SH1",
+            "deckId": "SH1-D1",
+            "label": "主装药",
+            "chargeKg": 43.26
+          },
+          {
+            "holeId": "D1",
+            "deckId": "D1-L",
+            "label": "下层",
+            "chargeKg": 57.15
+          },
+          {
+            "holeId": "D1",
+            "deckId": "D1-U",
+            "label": "上层",
+            "chargeKg": 38.1
+          }
+        ]
+      },
+      {
+        "stage": 2,
+        "nominalDelayMs": 25,
+        "toleranceMs": 6,
+        "windowLowMs": 19,
+        "windowHighMs": 31,
+        "used": false,
+        "stageChargeKg": 0,
+        "events": []
+      },
+      {
+        "stage": 3,
+        "nominalDelayMs": 50,
+        "toleranceMs": 7,
+        "windowLowMs": 43,
+        "windowHighMs": 57,
+        "used": false,
+        "stageChargeKg": 0,
+        "events": []
+      },
+      {
+        "stage": 4,
+        "nominalDelayMs": 75,
+        "toleranceMs": 8,
+        "windowLowMs": 67,
+        "windowHighMs": 83,
+        "used": false,
+        "stageChargeKg": 0,
+        "events": []
+      },
+      {
+        "stage": 5,
+        "nominalDelayMs": 100,
+        "toleranceMs": 9,
+        "windowLowMs": 91,
+        "windowHighMs": 109,
+        "used": false,
+        "stageChargeKg": 0,
+        "events": []
+      },
+      {
+        "stage": 6,
+        "nominalDelayMs": 125,
+        "toleranceMs": 10,
+        "windowLowMs": 115,
+        "windowHighMs": 135,
+        "used": false,
+        "stageChargeKg": 0,
+        "events": []
+      },
+      {
+        "stage": 7,
+        "nominalDelayMs": 150,
+        "toleranceMs": 11,
+        "windowLowMs": 139,
+        "windowHighMs": 161,
+        "used": false,
+        "stageChargeKg": 0,
+        "events": []
+      },
+      {
+        "stage": 8,
+        "nominalDelayMs": 175,
+        "toleranceMs": 12,
+        "windowLowMs": 163,
+        "windowHighMs": 187,
+        "used": false,
+        "stageChargeKg": 0,
+        "events": []
+      },
+      {
+        "stage": 9,
+        "nominalDelayMs": 200,
+        "toleranceMs": 13,
+        "windowLowMs": 187,
+        "windowHighMs": 213,
+        "used": false,
+        "stageChargeKg": 0,
+        "events": []
+      },
+      {
+        "stage": 10,
+        "nominalDelayMs": 250,
+        "toleranceMs": 16,
+        "windowLowMs": 234,
+        "windowHighMs": 266,
+        "used": false,
+        "stageChargeKg": 0,
+        "events": []
+      },
+      {
+        "stage": 11,
+        "nominalDelayMs": 300,
+        "toleranceMs": 18,
+        "windowLowMs": 282,
+        "windowHighMs": 318,
+        "used": false,
+        "stageChargeKg": 0,
+        "events": []
+      },
+      {
+        "stage": 12,
+        "nominalDelayMs": 350,
+        "toleranceMs": 20,
+        "windowLowMs": 330,
+        "windowHighMs": 370,
+        "used": false,
+        "stageChargeKg": 0,
+        "events": []
+      },
+      {
+        "stage": 13,
+        "nominalDelayMs": 400,
+        "toleranceMs": 22,
+        "windowLowMs": 378,
+        "windowHighMs": 422,
+        "used": false,
+        "stageChargeKg": 0,
+        "events": []
+      },
+      {
+        "stage": 14,
+        "nominalDelayMs": 450,
+        "toleranceMs": 24,
+        "windowLowMs": 426,
+        "windowHighMs": 474,
+        "used": false,
+        "stageChargeKg": 0,
+        "events": []
+      },
+      {
+        "stage": 15,
+        "nominalDelayMs": 500,
+        "toleranceMs": 26,
+        "windowLowMs": 474,
+        "windowHighMs": 526,
+        "used": false,
+        "stageChargeKg": 0,
+        "events": []
+      },
+      {
+        "stage": 16,
+        "nominalDelayMs": 550,
+        "toleranceMs": 28,
+        "windowLowMs": 522,
+        "windowHighMs": 578,
+        "used": false,
+        "stageChargeKg": 0,
+        "events": []
+      },
+      {
+        "stage": 17,
+        "nominalDelayMs": 600,
+        "toleranceMs": 30,
+        "windowLowMs": 570,
+        "windowHighMs": 630,
+        "used": false,
+        "stageChargeKg": 0,
+        "events": []
+      },
+      {
+        "stage": 18,
+        "nominalDelayMs": 650,
+        "toleranceMs": 32,
+        "windowLowMs": 618,
+        "windowHighMs": 682,
+        "used": false,
+        "stageChargeKg": 0,
+        "events": []
+      },
+      {
+        "stage": 19,
+        "nominalDelayMs": 700,
+        "toleranceMs": 34,
+        "windowLowMs": 666,
+        "windowHighMs": 734,
+        "used": false,
+        "stageChargeKg": 0,
+        "events": []
+      },
+      {
+        "stage": 20,
+        "nominalDelayMs": 750,
+        "toleranceMs": 36,
+        "windowLowMs": 714,
+        "windowHighMs": 786,
+        "used": false,
+        "stageChargeKg": 0,
+        "events": []
+      }
+    ],
+    "groups": [
+      {
+        "groupId": "G1",
+        "stages": [
+          1
+        ],
+        "merged": false,
+        "nominalDelayMs": 0,
+        "windowMs": [
+          0,
+          0
+        ],
+        "totalChargeKg": 642.52,
+        "eventKeys": [
+          "A1#A1-D1",
+          "A2#A2-D1",
+          "A3#A3-D1",
+          "A4#A4-D1",
+          "A5#A5-D1",
+          "SH1#SH1-D1",
+          "D1#D1-L",
+          "D1#D1-U"
+        ]
+      }
+    ],
+    "deckDelays": [
+      {
+        "holeId": "D1",
+        "stages": [
+          1,
+          1
+        ],
+        "nominalGapsMs": [
+          0
+        ],
+        "requiredGapMs": 25,
+        "ok": false,
+        "windowsOverlap": true
+      }
+    ]
+  },
+  "vibrationChecks": [
+    {
+      "groupId": "G1",
+      "stages": [
+        1
+      ],
+      "receptorId": "V1",
+      "receptorName": "山前村",
+      "kind": "village",
+      "totalChargeKg": 642.52,
+      "distanceM": 76.16,
+      "k": 180,
+      "alpha": 1.65,
+      "allowableChargeKg": 73.3,
+      "predictedVCmS": 4.952,
+      "limitVCmS": 1.5,
+      "utilization": 8.772,
+      "ok": false
+    },
+    {
+      "groupId": "G1",
+      "stages": [
+        1
+      ],
+      "receptorId": "P1",
+      "receptorName": "旧水塘",
+      "kind": "pond",
+      "totalChargeKg": 642.52,
+      "distanceM": 63.03,
+      "k": 120,
+      "alpha": 1.55,
+      "allowableChargeKg": 23.7,
+      "predictedVCmS": 5.504,
+      "limitVCmS": 1,
+      "utilization": 27.136,
+      "ok": false
+    }
+  ],
+  "issues": [
+    {
+      "code": "DECK_DELAY_TOO_SHORT",
+      "severity": "blocker",
+      "target": "D1",
+      "message": "孔 D1 分层装药上下层段别 1/1 的名义延时差 0.0 ms 小于要求的 25.0 ms，孔内分层可能同时起爆",
+      "details": {}
+    },
+    {
+      "code": "STEMMING_INSUFFICIENT",
+      "severity": "blocker",
+      "target": "SH1",
+      "message": "顶部堵塞长度 1.56 m 小于经验最小值 3.74 m（抵抗线 4.16 m × 0.9 与 25.0×孔径 140.0 mm 取大），存在冲孔、飞石风险",
+      "details": {
+        "actualStemmingM": 1.56,
+        "requiredStemmingM": 3.74,
+        "marginM": -2.19,
+        "designChargeKg": 43.3
+      }
+    },
+    {
+      "code": "VIBRATION_LIMIT_EXCEEDED",
+      "severity": "blocker",
+      "target": "G1",
+      "message": "G1（段别 1）在保护对象 山前村(V1) 处振动超限：距离 76.16 m，按 K=180.0、α=1.65 预测 v=4.952 cm/s，限值 [v]=1.5 cm/s；该等效同段总药量 642.5 kg，对应反推上限 73.3 kg，利用率 877.2%",
+      "details": {
+        "utilization": 8.772,
+        "allowableChargeKg": 73.3,
+        "totalChargeKg": 642.52,
+        "predictedVCmS": 4.952,
+        "limitVCmS": 1.5,
+        "distanceM": 76.16
+      }
+    },
+    {
+      "code": "VIBRATION_LIMIT_EXCEEDED",
+      "severity": "blocker",
+      "target": "G1",
+      "message": "G1（段别 1）在保护对象 旧水塘(P1) 处振动超限：距离 63.03 m，按 K=120.0、α=1.55 预测 v=5.504 cm/s，限值 [v]=1.0 cm/s；该等效同段总药量 642.5 kg，对应反推上限 23.7 kg，利用率 2713.6%",
+      "details": {
+        "utilization": 27.136,
+        "allowableChargeKg": 23.7,
+        "totalChargeKg": 642.52,
+        "predictedVCmS": 5.504,
+        "limitVCmS": 1,
+        "distanceM": 63.03
+      }
+    }
+  ],
+  "recommendations": [
+    "振动整改：G1（段别 1）对 山前村 超限（预测 4.952 vs 限值 1.5 cm/s），该等效同段药量需从 642.5 kg 降至约 73.3 kg 以下（削减约 569.2 kg）；可把组内部分炮孔改派到相邻后续段别（注意段别误差窗口可能叠合），或降低该组单孔药量/调整孔网。",
+    "振动整改：G1（段别 1）对 旧水塘 超限（预测 5.504 vs 限值 1.0 cm/s），该等效同段药量需从 642.5 kg 降至约 23.7 kg 以下（削减约 618.8 kg）；可把组内部分炮孔改派到相邻后续段别（注意段别误差窗口可能叠合），或降低该组单孔药量/调整孔网。",
+    "堵塞整改：孔 SH1 顶部堵塞不足（实际 1.56 m / 要求 3.74 m）；按最小堵塞反算单孔装药量不宜超过 4.5 kg，或增加堵塞长度、减小孔距/单耗、适当加深孔。",
+    "网路整改：孔 D1 分层装药上下层段别 1/1 的名义延时差 0.0 ms 小于要求的 25.0 ms，孔内分层可能同时起爆；请为同孔分层选用名义时差不小于 25.0 ms 的不同段别。"
+  ]
+}

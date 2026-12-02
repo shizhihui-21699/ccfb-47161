@@ -1,0 +1,81 @@
+{
+  "project": "某露天矿二期台阶爆破 - 装药与起爆网路校核示例",
+  "settings": {
+    "holeDiameterMm": 140,
+    "explosiveDensityKgM3": 1150,
+    "patternDensityCoeff": 1.25,
+    "defaultDeckIntervalM": 2.0,
+    "minIntervalStemmingM": 1.5,
+    "minDeckDelayMs": 25,
+    "distanceMode": "horizontal",
+    "chargeSafetyFactor": 1.0
+  },
+  "lithologies": {
+    "granite": {
+      "displayName": "花岗岩（坚硬，现场监测微调）",
+      "powderFactorKgPerM3": 0.50,
+      "k": 130,
+      "alpha": 1.58,
+      "stemmingCoeff": 0.9,
+      "diamStemmingFactor": 25
+    },
+    "limestone": {
+      "displayName": "石灰岩（中硬）",
+      "powderFactorKgPerM3": 0.42,
+      "k": 180,
+      "alpha": 1.65,
+      "stemmingCoeff": 0.8,
+      "diamStemmingFactor": 25
+    }
+  },
+  "detonators": [
+    { "stage": 1,  "nominalDelayMs": 0,   "toleranceMs": 0 },
+    { "stage": 2,  "nominalDelayMs": 25,  "toleranceMs": 6 },
+    { "stage": 3,  "nominalDelayMs": 50,  "toleranceMs": 7 },
+    { "stage": 4,  "nominalDelayMs": 75,  "toleranceMs": 8 },
+    { "stage": 5,  "nominalDelayMs": 100, "toleranceMs": 9 },
+    { "stage": 6,  "nominalDelayMs": 125, "toleranceMs": 10 },
+    { "stage": 7,  "nominalDelayMs": 150, "toleranceMs": 11 },
+    { "stage": 8,  "nominalDelayMs": 175, "toleranceMs": 12 },
+    { "stage": 9,  "nominalDelayMs": 200, "toleranceMs": 13 },
+    { "stage": 10, "nominalDelayMs": 250, "toleranceMs": 16 },
+    { "stage": 11, "nominalDelayMs": 300, "toleranceMs": 18 },
+    { "stage": 12, "nominalDelayMs": 350, "toleranceMs": 20 },
+    { "stage": 13, "nominalDelayMs": 400, "toleranceMs": 22 },
+    { "stage": 14, "nominalDelayMs": 450, "toleranceMs": 24 },
+    { "stage": 15, "nominalDelayMs": 500, "toleranceMs": 26 },
+    { "stage": 16, "nominalDelayMs": 550, "toleranceMs": 28 },
+    { "stage": 17, "nominalDelayMs": 600, "toleranceMs": 30 },
+    { "stage": 18, "nominalDelayMs": 650, "toleranceMs": 32 },
+    { "stage": 19, "nominalDelayMs": 700, "toleranceMs": 34 },
+    { "stage": 20, "nominalDelayMs": 750, "toleranceMs": 36 }
+  ],
+  "holes": [
+    { "id": "H01", "x": 0.0,   "y": 0.0,  "depthM": 12.5, "spacingM": 4.2, "lithology": "granite" },
+    { "id": "H02", "x": 4.2,   "y": 0.0,  "depthM": 13.0, "spacingM": 4.2, "lithology": "granite" },
+    { "id": "H03", "x": 8.4,   "y": 0.0,  "depthM": 13.2, "spacingM": 4.2, "lithology": "granite" },
+    { "id": "H04", "x": 12.6,  "y": 0.0,  "depthM": 12.8, "spacingM": 4.2, "lithology": "granite" },
+    { "id": "H05", "x": 16.8,  "y": 0.0,  "depthM": 12.2, "spacingM": 4.2, "lithology": "granite" },
+
+    { "id": "H06", "x": 0.0,   "y": 3.4,  "depthM": 13.5, "spacingM": 4.2, "lithology": "limestone" },
+    { "id": "H07", "x": 4.2,   "y": 3.4,  "depthM": 13.8, "spacingM": 4.2, "lithology": "granite" },
+    { "id": "H08", "x": 8.4,   "y": 3.4,  "depthM": 14.0, "spacingM": 4.2, "lithology": "granite" },
+    { "id": "H09", "x": 12.6,  "y": 3.4,  "depthM": 13.6, "spacingM": 4.2, "lithology": "granite" },
+    { "id": "H10", "x": 16.8,  "y": 3.4,  "depthM": 13.0, "spacingM": 4.2, "lithology": "granite" },
+
+    { "id": "H11", "x": 0.0,   "y": 6.8,  "depthM": 14.0, "spacingM": 4.2, "lithology": "limestone",
+      "decks": [
+        { "id": "H11-L", "chargeFraction": 0.6, "label": "下层装药", "intervalStemmingM": 2.0 },
+        { "id": "H11-U", "chargeFraction": 0.4, "label": "上层装药" }
+      ] },
+    { "id": "H12", "x": 4.2,   "y": 6.8,  "depthM": 13.4, "spacingM": 4.2, "lithology": "limestone" },
+    { "id": "H13", "x": 8.4,   "y": 6.8,  "depthM": 13.6, "spacingM": 4.2, "lithology": "granite" },
+    { "id": "H14", "x": 12.6,  "y": 6.8,  "depthM": 13.2, "spacingM": 4.2, "lithology": "granite" },
+    { "id": "H15", "x": 16.8,  "y": 6.8,  "depthM": 12.8, "spacingM": 4.2, "lithology": "granite" }
+  ],
+  "receptors": [
+    { "id": "V1", "name": "王家村（砖混民居）", "kind": "village", "x": 150.0, "y": 55.0, "allowableVCmS": 2.0 },
+    { "id": "P1", "name": "东水塘（塘埂/养殖区）", "kind": "pond", "x": -35.0, "y": 125.0, "allowableVCmS": 1.2 }
+  ],
+  "assignment": []
+}
